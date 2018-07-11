@@ -2,8 +2,9 @@
 # Requirements
 ## Tenents
 # Use Cases
+# Tools/Technologies
 # Architecture
 # Key Design Decisions
-# Other Considerations
+# Tests
 # Resources
 
