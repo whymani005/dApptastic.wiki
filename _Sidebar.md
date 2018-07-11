@@ -1,2 +1,2 @@
-Intro
-Contact
+* Intro
+* Contact
