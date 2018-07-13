@@ -5,6 +5,9 @@
 # Tools/Technologies
 # Architecture
 # Key Design Decisions
+## Contracts
+1. Single contact with structs
+2. Factory/Child contracts - [IMPLEMENTED]
 ## Storing Users
 To keep track of pledges that belong to a single authenticated(by uPort) user. 
 1. uPort MNID\
