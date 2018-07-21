@@ -7,7 +7,7 @@ change driven by goal setting tied to financial incentivizes.
 # Tools/Technologies
 `Database` - Local blockchain, Ethereum’s Testnet Rinkeby blockchain.\
 `Hosting` - IPFS\
-`Frontend` - React/Redux/ReduxRouter with Webpack/Babel\
+`Frontend` - React/Redux/ReduxRouter with Webpack/Babel, [Semantic-UI](https://semantic-ui.com/), [Avataars](https://getavataaars.com/)\
 `Domain name` - tbd\
 `Package Manager` - NPM, ethPM\
 `Programing language` - Solidity 0.4.24\
