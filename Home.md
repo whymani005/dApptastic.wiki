@@ -1,8 +1,20 @@
 # Introduction
+A decentralized application running on the Ethereum blockchain, to empower real behavioral
+change driven by goal setting tied to financial incentivizes.
 # Requirements
 ## Tenents
 # Use Cases
 # Tools/Technologies
+`Database` - Local blockchain, Ethereum’s Testnet Rinkeby blockchain.\
+`Hosting` - IPFS\
+`Frontend` - React/Redux/ReduxRouter with Webpack/Babel\
+`Domain name` - tbd\
+`Package Manager` - NPM, ethPM\
+`Programing language` - Solidity 0.4.24\
+`Frameworks` - Trufffle\
+`Development server` - Node.js, ganache-cli\
+`Transaction Signing` - Metamask\
+`Authentication` - uPort
 # Architecture
 # Key Design Decisions
 ## Contracts
