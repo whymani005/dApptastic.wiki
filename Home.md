@@ -33,5 +33,9 @@ Usually the address key is a MetaMask address from which the transaction happens
 #### 3. uPort address - [IMPLEMENTED]
 I chose the address key here to be the value returned by [MNID.decode()](https://github.com/uport-project/mnid).
 I'm thinking of storing the MNID from uPort as the ‘user address’ key, and not the actual wallet address. A pledge could only be modified if and only if the userNetworkSpecificAddress of the current authenticated user matches the userNetworkSpecificAddress of the creator of that Item.
+## Storing Checkins
+To keep track of what days the user checked in for a given active ongoing pledge.
+#### 1. mapping(uint => bool) public checkins saved as storage variable
+#### 2. uint[] checkins saved along with other attributes as part of an IPFS hash
 # Tests
 # Resources
