@@ -36,6 +36,14 @@ I'm thinking of storing the MNID from uPort as the ‘user address’ key, and n
 ## Storing Checkins
 To keep track of what days the user checked in for a given active ongoing pledge.
 #### 1. mapping(uint => bool) public checkins saved as storage variable
-#### 2. uint[] checkins saved along with other attributes as part of an IPFS hash
+-Pro: Takes care of having only unique values by nature\
+-Con: Storage var will cost more, and no inherent benefit by having this on-chain
+#### 2. uint[] checkins saved along with other attributes as part of a JSON object in an IPFS hash
+-Con: Possible to have duplicates
+-Pro: lower gas costs
+#### 3. bool[FIXED_SIZE_OF_PLEDGE_LENGTH] checkins saved along with other attributes as part of a JSON object in an IPFS hash
+-Ex: [true, false, false, true, false, false,....]
+-Pro: lower gas cost
+# Cost Analysis
 # Tests
 # Resources
