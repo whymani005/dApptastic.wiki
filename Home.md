@@ -1,9 +1,13 @@
 # Introduction
-A decentralized application running on the Ethereum blockchain, to empower real behavioral
-change driven by goal setting tied to financial incentivizes.
+* A decentralized application running on the Ethereum blockchain, to empower real behavioral
+change driven by goal setting tied to financial incentivizes.\
+* A Pledge contract is a binding agreement you sign with yourself to ensure that you follow through with your intentions, and it does this by utilizing the psychological power of loss aversion and accountability to drive behavior change.
+* By asking users to create a Pledge, dApptastic helps users define their goal (whatever it may be), acknowledge what it’ll take to accomplish it, and leverage the power of putting money on the line to turn that goal into a reality.
 # Requirements
 ## Tenents
 # Use Cases
+1. The user (authenticated or not) can go to the home page to view all ongoing and finished pledges currently on the platform.
+2. A user has an ability to create a new pledge after a successful uPort login.
 # Tools/Technologies
 `Database` - Local blockchain, Ethereum’s Testnet Rinkeby blockchain.\
 `Hosting` - IPFS\
