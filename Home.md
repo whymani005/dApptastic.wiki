@@ -46,7 +46,7 @@ To keep track of what days the user checked in for a given active ongoing pledge
 * Cons: 
   * Unordered/Unsorted 
   * Possible to have duplicates, as prevention of duplicates would mean looping in the contract, which is not cost-effective.
-#### 3. A fixed bool[PLEDGE_LENGTH] checkins saved along with other attributes as part of a JSON object in an IPFS hash
+#### 3. bool[PLEDGE__DAYS_LENGTH] saved along with other attributes as part of a JSON object in an IPFS hash
 -Ex: [true, false, false, true, false, false,....]
 -Pro: lower gas cost
 ***
