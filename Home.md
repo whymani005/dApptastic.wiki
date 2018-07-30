@@ -52,7 +52,7 @@ To keep track of what days the user checked in for a given active ongoing pledge
 * Cons: 
   * Unordered/Unsorted 
   * Possible to have duplicates, as prevention of duplicates would mean looping in the contract, which is not cost-effective.
-#### 3. bool[PLEDGE_DAYS_LENGTH] as storage variable ([true, true, false,....]) - [IMPLEMENTED]
+#### 3. bool[PLEDGE_DAYS_LENGTH]. Storage variable. [IMPLEMENTED]
 * Pros: 
   * array is a restricted and known length, so we can still loop over without gas costs being too high
 * Cons: 
