@@ -45,16 +45,18 @@ To keep track of what days the user checked in for a given active ongoing pledge
 * Pros: 
   * Takes care of having only unique values by nature
 * Con: 
-  * Storage var will cost more, and no inherent benefit by having this on-chain
-#### 2. uint8[] only containing the days that the user has checked in. Saved along with other attributes as part of a JSON object in an IPFS hash
+  * Not able to loop over
+#### 2. uint8[] only containing the days that the user has checked in. Storage variable.
 * Pros: 
   * lower gas costs
 * Cons: 
   * Unordered/Unsorted 
   * Possible to have duplicates, as prevention of duplicates would mean looping in the contract, which is not cost-effective.
-#### 3. bool[PLEDGE__DAYS_LENGTH] saved along with other attributes as part of a JSON object in an IPFS hash
--Ex: [true, false, false, true, false, false,....]
--Pro: lower gas cost
+#### 3. bool[PLEDGE_DAYS_LENGTH] as storage variable ([true, true, false,....]) - [IMPLEMENTED]
+* Pros: 
+  * array is a restricted and known length, so we can still loop over without gas costs being too high
+* Cons: 
+  * tbd
 ***
 
 # Cost Analysis
