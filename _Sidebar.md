@@ -1,5 +1,5 @@
 [Introduction](https://github.com/whymani005/dApptastic/wiki#introduction)\
-[Requirements](https://github.com/whymani005/dApptastic/wiki#requirements)\
+[Tenents](https://github.com/whymani005/dApptastic/wiki#tenents)\
 [User Stories](https://github.com/whymani005/dApptastic/wiki#user-stories)\
 [Tech Stack](https://github.com/whymani005/dApptastic/wiki#tech-stack)\
 [Architecture](https://github.com/whymani005/dApptastic/wiki#architecture)\
