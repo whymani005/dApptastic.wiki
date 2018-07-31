@@ -7,7 +7,7 @@ change driven by goal setting tied to financial incentivizes.
 # Glossary/Features
 * **Pledge**: A contract representation of a commitment to a goal defined by goal type, number of days, success threshold, pledge amount
 * **Success Threshold**: A user chosen value between 40-75%
-  * If the number of days they successfully completed this goal falls between a user defined percentage range of 40-75%, then the pledge is considered successful, and hence when the pledge is closed anytime after this rate is met, they will receive their pledge amount back into their account. Or else, they will lose it to the recipient account chosen at the time of pledge creation.
+  * If the number of days they successfully completed this daily goal is equal or above this rate, then the pledge is considered successful, and hence when the pledge is closed anytime after this rate is met, they will receive their pledge amount back into their account. Or else, they will lose it to the recipient account chosen at the time of pledge creation.
   * To incentivize against closing the pledge at the least percentage rate possible (i.e 40%), users will have the ability to customize their avatar attached to the profile on this platform. An increasing number of customization features will get unlocked if and only if they meet higher thresholds.
 
 # User Stories
