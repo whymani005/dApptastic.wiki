@@ -3,15 +3,18 @@
 change driven by goal setting tied to financial incentivizes.
 * A Pledge contract is a binding agreement you sign with yourself to ensure that you follow through with your intentions, and it does this by utilizing the psychological power of loss aversion and accountability to drive behavior change.
 * By asking users to create a Pledge, dApptastic helps users define their goal (whatever it may be), acknowledge what it’ll take to accomplish it, and leverage the power of putting money on the line to turn that goal into a reality.
-# Requirements
-## Tenents
+# Tenents
 * An absolute minimum of on-chain computation and data usage
 * A clear UI to notify users of any status changes in background processes.
 # User Stories
+### Browse
 1. Any user opens up the web app. The user is shown the home page where they can view all ongoing and finished pledges currently on the platform. They can also see stats on total number of pledges, total amount pledged, total users, etc. The user is also show a login button in order to authenticate and create their own pledge.
 2. A user opens up the web app, and successfully authenticates using uPort for the first time. The profile tab shows some account info and an empty avatar. The user is redirected to their dashboard showing their name and location. The previous pledges section is empty, and the current pledges section prompts them to create a new pledge with various input fields - goalType, amount, pledgeLength, etc.
-3. A user successfully creates a pledge. The current pledge section shows details of their ongoing active pledge. The user will only be able to 'checkin' for the current day. Any previous days in relation to the creationDate of the pledge will not be editable after the day has passed. Any future days will also not be editable until the day is the current day. The home page will update to include their pledge in the list, and the stats will be updated to account for the newly created pledge by this user. A user should not be able to create more than one current pledge.
+### Pledge Creation/Updates
+3. A user successfully creates a pledge. The current pledge section shows details of their ongoing active pledge. The user will only be able to 'checkin' for the current day. The home page will update to include their pledge in the list, and the stats will be updated to account for the newly created pledge by this user. A user should not be able to create more than one active pledge at a time.
 4. A user wants to close an existing pledge. A user with an active pledge returns to the web app, and successfully authenticates using uPort. The user is redirected to the dashboard and clicks on 'Finish Pledge' on an active pledge. The contract should distribute the amount to the recipient/owner depending on the success % of the pledge, and mark the pledge as inactive. This pledge should then appear under 'Previous Pledges' in the dashboard. At this point, the user can create another active pledge.
+### Profile Changes
+5. A user can change their avatar attached to their profile. More and more customization options unlock as the users percentage of successful pledges increases. This incentivizes the user to keep a high success record, even though they might've matched the success threshold they set at the time of pledge creation.
 # Tech Stack
 `Database` - Local blockchain, Ethereum’s Testnet Rinkeby blockchain.\
 `Hosting` - IPFS\
