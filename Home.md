@@ -36,7 +36,7 @@ change driven by goal setting tied to financial incentivizes.
 `Transaction Signing` - Metamask\
 `Authentication` - uPort
 
-# Design_Pattern_Desicions
+# Design_Pattern_Decisions
 ## Contracts
 #### 1. Single contact with structs
 #### 2. Factory/Child contracts - [IMPLEMENTED]
