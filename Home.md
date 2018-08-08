@@ -72,6 +72,7 @@ To keep track of what days the user checked in for a given active ongoing pledge
 * Cons: 
   * tbd
 ***
+## Emergency Stop
 
 # Avoiding_Common_Attacks
 # Cost Analysis
