@@ -7,4 +7,5 @@
 * [Contracts](https://github.com/whymani005/dApptastic/wiki#contracts)
 * [Users](https://github.com/whymani005/dApptastic/wiki#storing-users)
 * [Checkins](https://github.com/whymani005/dApptastic/wiki#storing-checkins)
+* [Emergency Stop](https://github.com/whymani005/dApptastic/wiki#emergency-stop)
 
