@@ -71,8 +71,10 @@ To keep track of what days the user checked in for a given active ongoing pledge
   * array is a restricted and known length, so we can still loop over without gas costs being too high
 * Cons: 
   * tbd
-***
+
 ## Emergency Stop
+
+***
 
 # Avoiding_Common_Attacks
 # Cost Analysis
