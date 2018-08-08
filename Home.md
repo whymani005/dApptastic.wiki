@@ -35,8 +35,8 @@ change driven by goal setting tied to financial incentivizes.
 `Development server` - Node.js, ganache-cli\
 `Transaction Signing` - Metamask\
 `Authentication` - uPort
-# Architecture
-# Key Design Decisions
+
+# Design_Pattern_Desicions
 ## Contracts
 #### 1. Single contact with structs
 #### 2. Factory/Child contracts - [IMPLEMENTED]
@@ -73,6 +73,5 @@ To keep track of what days the user checked in for a given active ongoing pledge
   * tbd
 ***
 
+# Avoiding_Common_Attacks
 # Cost Analysis
-# Tests
-# Resources
