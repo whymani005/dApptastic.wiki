@@ -22,6 +22,7 @@ change driven by goal setting tied to financial incentivizes.
 
 # Tenents
 * An absolute minimum of on-chain computation and data usage
+* A user should not be able to manipulate storage vars/application state differently from the UI vs. from directly calling contract methods from backend.
 * A clear UI to notify users of any status changes in background processes.
 
 # Tech Stack
